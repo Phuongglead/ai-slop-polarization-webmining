@@ -1,0 +1,17 @@
+pandas
+numpy
+scipy
+scikit-learn
+matplotlib
+networkx>=3.2
+gensim>=4.3
+twscrape
+torch
+transformers
+streamlit
+plotly
+# used by data_preparation/process_posts.py (text features)
+emoji
+unidecode
+contractions
+nltk

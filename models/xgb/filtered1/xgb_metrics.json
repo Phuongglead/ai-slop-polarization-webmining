@@ -1,0 +1,18 @@
+{
+  "accuracy": 0.8349563550128665,
+  "precision": 0.8325504931892908,
+  "recall": 0.5808618712108798,
+  "f1": 0.6842968825402953,
+  "roc_auc": 0.8592348436509886,
+  "confusion_matrix": [
+    [
+      13003,
+      713
+    ],
+    [
+      2558,
+      3545
+    ]
+  ],
+  "classification_report": "              precision    recall  f1-score   support\n\n           0       0.84      0.95      0.89     13716\n           1       0.83      0.58      0.68      6103\n\n    accuracy                           0.83     19819\n   macro avg       0.83      0.76      0.79     19819\nweighted avg       0.83      0.83      0.83     19819\n"
+}

@@ -1,0 +1,10 @@
+feature
+num_emojis
+num_text_emojis
+num_caps_words
+num_unicode_chars
+contains_media
+contains_link
+num_tagged_people
+tagged_grok
+used_slang

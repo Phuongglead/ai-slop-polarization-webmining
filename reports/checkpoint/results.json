@@ -1,0 +1,491 @@
+{
+  "graph": {
+    "nodes": 101081,
+    "edges": 130991,
+    "reply_edges": 126857,
+    "mention_edges": 4469,
+    "weakly_connected_components": 9,
+    "thread_owners": 742
+  },
+  "ranking": {
+    "convergence": {
+      "0.5": 30,
+      "0.7": 57,
+      "0.85": 123,
+      "0.95": 200
+    },
+    "vs_networkx": {
+      "pagerank_max_abs_diff": 4.993049665565075e-09,
+      "hub_max_abs_diff": 4.1702578890134845e-12,
+      "authority_max_abs_diff": 2.826662515165168e-11
+    },
+    "hits_iterations": 70,
+    "spearman_pagerank_vs_ai_mean": {
+      "rho": 0.1364027535098755,
+      "p": 1.5230994196016714e-26,
+      "n": 6056
+    },
+    "ai_label_rate": {
+      "all_labelled_users": 0.2906208718626156,
+      "top100_hubs": 0.4,
+      "top100_pagerank": 0.52
+    },
+    "top_pagerank": [
+      {
+        "user": "realdonaldtrump",
+        "pagerank": 0.02424,
+        "authority": 0.16464,
+        "n_scored": 0,
+        "ai_mean": NaN
+      },
+      {
+        "user": "kaitrump",
+        "pagerank": 0.021,
+        "authority": 0.00035,
+        "n_scored": 0,
+        "ai_mean": NaN
+      },
+      {
+        "user": "collinrugg",
+        "pagerank": 0.01004,
+        "authority": 0.02257,
+        "n_scored": 1,
+        "ai_mean": 0.86371
+      },
+      {
+        "user": "mikesington",
+        "pagerank": 0.00832,
+        "authority": 0.00048,
+        "n_scored": 0,
+        "ai_mean": NaN
+      },
+      {
+        "user": "whitehouse",
+        "pagerank": 0.00732,
+        "authority": 0.04571,
+        "n_scored": 0,
+        "ai_mean": NaN
+      },
+      {
+        "user": "rightwingcope",
+        "pagerank": 0.00673,
+        "authority": 0.00011,
+        "n_scored": 0,
+        "ai_mean": NaN
+      },
+      {
+        "user": "elonmusk",
+        "pagerank": 0.00601,
+        "authority": 0.06059,
+        "n_scored": 6,
+        "ai_mean": 0.52825
+      },
+      {
+        "user": "repthomasmassie",
+        "pagerank": 0.0056,
+        "authority": 0.00034,
+        "n_scored": 0,
+        "ai_mean": NaN
+      },
+      {
+        "user": "thedebralea",
+        "pagerank": 0.0049,
+        "authority": 6e-05,
+        "n_scored": 0,
+        "ai_mean": NaN
+      },
+      {
+        "user": "rileyrl",
+        "pagerank": 0.00477,
+        "authority": 0.0,
+        "n_scored": 1,
+        "ai_mean": 0.18911
+      }
+    ],
+    "top_hubs_commenters": [
+      {
+        "user": "user_735d8f",
+        "hub": 0.02159,
+        "n_scored": 11,
+        "ai_mean": 0.05023
+      },
+      {
+        "user": "user_6d41f6",
+        "hub": 0.01476,
+        "n_scored": 67,
+        "ai_mean": 0.32421
+      },
+      {
+        "user": "user_868ec2",
+        "hub": 0.009,
+        "n_scored": 31,
+        "ai_mean": 0.40782
+      },
+      {
+        "user": "user_d9451c",
+        "hub": 0.00825,
+        "n_scored": 18,
+        "ai_mean": 0.51816
+      },
+      {
+        "user": "user_678dd5",
+        "hub": 0.00661,
+        "n_scored": 67,
+        "ai_mean": 0.34662
+      },
+      {
+        "user": "user_0c2eab",
+        "hub": 0.00481,
+        "n_scored": 11,
+        "ai_mean": 0.44585
+      },
+      {
+        "user": "user_6fe914",
+        "hub": 0.00463,
+        "n_scored": 20,
+        "ai_mean": 0.4587
+      },
+      {
+        "user": "user_8a55fc",
+        "hub": 0.00437,
+        "n_scored": 11,
+        "ai_mean": 0.36692
+      },
+      {
+        "user": "user_ef7c4f",
+        "hub": 0.00428,
+        "n_scored": 31,
+        "ai_mean": 0.39024
+      },
+      {
+        "user": "user_51f15d",
+        "hub": 0.00384,
+        "n_scored": 8,
+        "ai_mean": 0.47168
+      }
+    ]
+  },
+  "communities": {
+    "n_communities": 135,
+    "modularity": 0.8472902570096017,
+    "sizes_top10": [
+      4641,
+      4582,
+      1878,
+      1846,
+      1678,
+      1672,
+      1630,
+      1587,
+      1527,
+      1501
+    ],
+    "communities_with_20plus_labelled": 101,
+    "ai_share_range": [
+      0.13513513513513514,
+      0.5625
+    ],
+    "observed_std": 0.08100901931449261,
+    "null_std_mean": 0.07071373015679687,
+    "null_std_p95": 0.08006916797378621,
+    "perm_p": 0.037,
+    "chi2": 142.00086770728623,
+    "chi2_dof": 100,
+    "chi2_p": 0.003691515371852639,
+    "girvan_newman_vs_louvain": {
+      "subgraph": "5-core, 250 nodes, 942 edges",
+      "girvan_newman": {
+        "best_modularity": 0.2326960418617694,
+        "n_communities": 30,
+        "levels_explored": 40,
+        "seconds": 28.14
+      },
+      "louvain": {
+        "modularity": 0.44319534610561734,
+        "n_communities": 9,
+        "seconds": 0.008
+      }
+    }
+  },
+  "homophily": {
+    "labelled_users": 6056,
+    "ai_share": 0.2906208718626156,
+    "assortativity": 0.02749190592846779,
+    "labelled_subgraph_edges": 5548,
+    "neighbour_vote": {
+      "n": 5603,
+      "auc": 0.5134105441955472
+    },
+    "label_propagation_hidden20": {
+      "folds": 5,
+      "auc_mean": 0.5036903065764606,
+      "auc_std": 0.02056412953187671
+    }
+  },
+  "accounts": {
+    "n_users": 6056,
+    "ai_share": 0.2906208718626156,
+    "node2vec": {
+      "walks": 119040,
+      "dim": 32,
+      "p": 1.0,
+      "q": 0.5,
+      "seconds": 34.2
+    },
+    "cv5_logreg": {
+      "behaviour (text style)": {
+        "auc": 0.6776801739509779,
+        "auc_std": 0.011745134881428147,
+        "f1": 0.4785846211576633,
+        "n_features": 8
+      },
+      "graph centrality + community": {
+        "auc": 0.5627191446369372,
+        "auc_std": 0.017926432389394998,
+        "f1": 0.3623205222575593,
+        "n_features": 8
+      },
+      "node2vec": {
+        "auc": 0.5533886222425408,
+        "auc_std": 0.01808718985527246,
+        "f1": 0.3900620221825086,
+        "n_features": 32
+      },
+      "graph + node2vec": {
+        "auc": 0.5626097138370739,
+        "auc_std": 0.017802303587119213,
+        "f1": 0.3898863496219541,
+        "n_features": 40
+      },
+      "all": {
+        "auc": 0.6738814646314241,
+        "auc_std": 0.01036927659348197,
+        "f1": 0.4837499903688041,
+        "n_features": 48
+      }
+    }
+  },
+  "opinion": {
+    "sentiment_by_ai": {
+      "False": {
+        "negative": 0.429,
+        "neutral": 0.45,
+        "positive": 0.121
+      },
+      "True": {
+        "negative": 0.49,
+        "neutral": 0.357,
+        "positive": 0.153
+      }
+    },
+    "chi2": 998.6628023269391,
+    "p": 1.390361821126545e-217,
+    "n": 131220,
+    "sentiment_by_level": {
+      "level1_human": {
+        "negative": 0.398,
+        "neutral": 0.445,
+        "positive": 0.157
+      },
+      "level1_ai": {
+        "negative": 0.462,
+        "neutral": 0.346,
+        "positive": 0.192
+      },
+      "level2_human": {
+        "negative": 0.441,
+        "neutral": 0.452,
+        "positive": 0.107
+      },
+      "level2_ai": {
+        "negative": 0.505,
+        "neutral": 0.363,
+        "positive": 0.133
+      }
+    },
+    "spam_type_counts_all": {
+      "insufficient": 330,
+      "none": 285,
+      "defaming": 51,
+      "hype": 39,
+      "polarising": 4
+    },
+    "spam_type_counts_50plus_ai": {
+      "none": 111,
+      "defaming": 41,
+      "hype": 31,
+      "polarising": 4
+    },
+    "lift_above_threshold_but_ci_includes_1": 62,
+    "top_hype": [
+      {
+        "influencer": "kaitmarieox",
+        "n_comments": 212,
+        "ai_ratio": 0.33,
+        "pos_ai": 0.157,
+        "pos_human": 0.028,
+        "neg_ai": 0.457,
+        "neg_human": 0.43,
+        "hype_lift": 5.579,
+        "hype_lo": 2.029,
+        "hype_hi": 28.4,
+        "defame_lift": 1.064,
+        "defame_lo": 0.761,
+        "defame_hi": 1.461
+      },
+      {
+        "influencer": "therabbithole84",
+        "n_comments": 140,
+        "ai_ratio": 0.364,
+        "pos_ai": 0.255,
+        "pos_human": 0.056,
+        "neg_ai": 0.431,
+        "neg_human": 0.449,
+        "hype_lift": 4.537,
+        "hype_lo": 1.903,
+        "hype_hi": 19.196,
+        "defame_lift": 0.96,
+        "defame_lo": 0.611,
+        "defame_hi": 1.397
+      },
+      {
+        "influencer": "jdvance",
+        "n_comments": 268,
+        "ai_ratio": 0.433,
+        "pos_ai": 0.578,
+        "pos_human": 0.263,
+        "neg_ai": 0.19,
+        "neg_human": 0.421,
+        "hype_lift": 2.195,
+        "hype_lo": 1.623,
+        "hype_hi": 3.045,
+        "defame_lift": 0.45,
+        "defame_lo": 0.291,
+        "defame_hi": 0.667
+      },
+      {
+        "influencer": "magyarpetermp",
+        "n_comments": 260,
+        "ai_ratio": 0.215,
+        "pos_ai": 0.304,
+        "pos_human": 0.108,
+        "neg_ai": 0.25,
+        "neg_human": 0.358,
+        "hype_lift": 2.815,
+        "hype_lo": 1.545,
+        "hype_hi": 4.986,
+        "defame_lift": 0.699,
+        "defame_lo": 0.378,
+        "defame_hi": 1.049
+      },
+      {
+        "influencer": "whitehouse",
+        "n_comments": 4245,
+        "ai_ratio": 0.26,
+        "pos_ai": 0.38,
+        "pos_human": 0.236,
+        "neg_ai": 0.307,
+        "neg_human": 0.279,
+        "hype_lift": 1.606,
+        "hype_lo": 1.452,
+        "hype_hi": 1.765,
+        "defame_lift": 1.101,
+        "defame_lo": 0.992,
+        "defame_hi": 1.231
+      }
+    ],
+    "top_defaming": [
+      {
+        "influencer": "puckempire",
+        "n_comments": 215,
+        "ai_ratio": 0.26,
+        "pos_ai": 0.054,
+        "pos_human": 0.157,
+        "neg_ai": 0.679,
+        "neg_human": 0.358,
+        "hype_lift": 0.341,
+        "hype_lo": 0.0,
+        "hype_hi": 0.852,
+        "defame_lift": 1.893,
+        "defame_lo": 1.459,
+        "defame_hi": 2.518
+      },
+      {
+        "influencer": "sirdukedevin",
+        "n_comments": 245,
+        "ai_ratio": 0.327,
+        "pos_ai": 0.075,
+        "pos_human": 0.121,
+        "neg_ai": 0.512,
+        "neg_human": 0.279,
+        "hype_lift": 0.619,
+        "hype_lo": 0.179,
+        "hype_hi": 1.375,
+        "defame_lift": 1.838,
+        "defame_lo": 1.359,
+        "defame_hi": 2.521
+      },
+      {
+        "influencer": "calltoactivism",
+        "n_comments": 804,
+        "ai_ratio": 0.326,
+        "pos_ai": 0.05,
+        "pos_human": 0.094,
+        "neg_ai": 0.611,
+        "neg_human": 0.399,
+        "hype_lift": 0.527,
+        "hype_lo": 0.243,
+        "hype_hi": 0.88,
+        "defame_lift": 1.532,
+        "defame_lo": 1.343,
+        "defame_hi": 1.754
+      },
+      {
+        "influencer": "walshfreedom",
+        "n_comments": 311,
+        "ai_ratio": 0.363,
+        "pos_ai": 0.133,
+        "pos_human": 0.101,
+        "neg_ai": 0.673,
+        "neg_human": 0.424,
+        "hype_lift": 1.314,
+        "hype_lo": 0.714,
+        "hype_hi": 2.474,
+        "defame_lift": 1.585,
+        "defame_lo": 1.31,
+        "defame_hi": 1.983
+      },
+      {
+        "influencer": "nickjfuentes",
+        "n_comments": 235,
+        "ai_ratio": 0.277,
+        "pos_ai": 0.062,
+        "pos_human": 0.082,
+        "neg_ai": 0.708,
+        "neg_human": 0.465,
+        "hype_lift": 0.747,
+        "hype_lo": 0.131,
+        "hype_hi": 1.962,
+        "defame_lift": 1.523,
+        "defame_lo": 1.221,
+        "defame_hi": 1.88
+      }
+    ]
+  },
+  "temporal": {
+    "days": 27,
+    "ai_ratio_new_mean": 0.2934315699734512,
+    "ai_ratio_new_min_max": [
+      0.23356401384083045,
+      0.33554817275747506
+    ],
+    "modularity_range": [
+      0.8472902570096017,
+      0.9018603278777032
+    ],
+    "users_first_last": [
+      22923,
+      101081
+    ]
+  }
+}
