@@ -64,6 +64,13 @@ function parseFloat(value: string): number {
   return Number.isNaN(num) ? 0 : num;
 }
 
+// The CSV stores the probability of the *predicted* label, so a confident NOT-HATE
+// comment has hate_prob ≈ 0.99. Convert it to the probability of the positive class.
+function positiveClassProb(isPositive: boolean, value: string): number {
+  const p = parseFloat(value);
+  return isPositive ? p : 1 - p;
+}
+
 export async function GET() {
   try {
     const filePath = path.join(
@@ -184,9 +191,12 @@ export async function GET() {
         irony_label: values[indices.irony_label] || "non_irony",
         irony_prob: parseFloat(values[indices.irony_prob]),
         hate_label,
-        hate_prob: parseFloat(values[indices.hate_prob]),
+        hate_prob: positiveClassProb(hate_label === "HATE", values[indices.hate_prob]),
         offensive_label,
-        offensive_prob: parseFloat(values[indices.offensive_prob]),
+        offensive_prob: positiveClassProb(
+          offensive_label === "offensive",
+          values[indices.offensive_prob]
+        ),
         hate: parseFloat(values[indices.hate]),
         aggression: parseFloat(values[indices.aggression]),
         violence: parseFloat(values[indices.violence]),
