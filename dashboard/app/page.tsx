@@ -28,6 +28,7 @@ import {
   Zap,
 } from "lucide-react";
 import * as THREE from "three";
+import LiveMonitor from "./live-monitor";
 
 // --- TYPES ---
 interface Comment {
@@ -1081,7 +1082,7 @@ const TopUsersChart = ({ stats }: { stats: DataStats }) => {
 
 // --- MAIN APP COMPONENT ---
 export default function App() {
-  const [activeTab, setActiveTab] = useState("dashboard");
+  const [activeTab, setActiveTab] = useState("live");
   const [data, setData] = useState<ProcessedData | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -1136,6 +1137,7 @@ export default function App() {
 
         <div className="flex flex-col gap-6 w-full">
           {[
+            { id: "live", icon: Activity, label: "Live" },
             { id: "dashboard", icon: BarChart, label: "Viz" },
             { id: "users", icon: Users, label: "Users" },
             { id: "detector", icon: Brain, label: "Analyze" },
@@ -1181,6 +1183,9 @@ export default function App() {
         </header>
 
         <div className="p-8 max-w-7xl mx-auto space-y-8">
+          {/* Monitoring view: replay or live output of the web-mining pipeline */}
+          {activeTab === "live" && <LiveMonitor />}
+
           {/* Dashboard View */}
           {activeTab === "dashboard" && (
             <div className="space-y-6">

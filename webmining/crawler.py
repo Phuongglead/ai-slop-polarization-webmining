@@ -4,7 +4,7 @@ Per influencer it fetches recent posts, and re-visits posts younger than LOOKBAC
 because replies keep arriving for a few days. Tweets already in the database are skipped
 when deciding what to expand, so each run only pays for new content.
 
-Output: data-ai-slop-detector/raw/YYYY-MM-DD/<influencer>.json in the seed format plus
+Output: data-ai-slop-detector/raw/YYYY-MM-DD/<influencer>_HHMMSS.json in the seed format plus
 id / user_id / created_at / in_reply_to_id / mentions / lang, so webmining.ingest can read both.
 
 Accounts (one-time setup, stored outside git):
@@ -98,7 +98,8 @@ async def crawl(influencers=None, known_ids=frozenset(), log=print):
         stats["seconds"] = round(time.time() - t0, 1)
         all_stats.append(stats)
         if data:
-            path = out_dir / f"{name}.json"
+            # one file per run, so several runs on the same day are all ingested
+            path = out_dir / f"{name}_{today.strftime('%H%M%S')}.json"
             path.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
             written.append(path)
         await asyncio.sleep(5)
